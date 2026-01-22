@@ -4,3 +4,6 @@ target/
 .terraform/
 *.iml
 .idea/
+minikube-linux-amd64
+*.exe
+*.bin
