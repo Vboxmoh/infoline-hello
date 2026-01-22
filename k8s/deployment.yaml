@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: infoline-hello
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: infoline-hello
+  template:
+    metadata:
+      labels:
+        app: infoline-hello
+    spec:
+      containers:
+        - name: infoline-hello
+          image: infoline-hello:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
